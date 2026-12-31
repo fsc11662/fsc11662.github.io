@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>下载站 · 云端存储器 / 网聊 / 纪元 AI</title>
-<meta name="description" content="产品入口：云端存储器、网聊 Online Chatting、纪元 AI 对话。">
+<meta name="description" content="产品入口：云端存储器、网聊 Online Chatting 客户端下载，纪元 AI 网页版直接对话。">
 <meta name="theme-color" content="#0e1116">
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230e1116'/%3E%3Cpath d='M8 10a3 3 0 0 1 3-3h10a3 3 0 0 1 3 3v7a3 3 0 0 1-3 3h-5l-4 4v-4h-1a3 3 0 0 1-3-3z' fill='%235aa9ff'/%3E%3C/svg%3E">
 <style>
@@ -21,13 +21,17 @@
   header{text-align:center;margin-bottom:30px}
   h1{font-size:22px;font-weight:650;margin:0 0 6px;letter-spacing:.01em}
   p.sub{margin:0;color:var(--faint);font-size:13px}
-  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px}
+  h2.sec{font-size:12px;font-weight:600;letter-spacing:.12em;color:var(--faint);
+    text-transform:uppercase;margin:0 0 12px}
+  .block + .block{margin-top:26px}
+  .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+  .grid.one{grid-template-columns:1fr}
   .entry{display:block;background:linear-gradient(180deg,var(--panel-2),var(--panel));border:1px solid var(--line);
     border-radius:16px;padding:26px 24px;transition:border-color .15s,transform .15s}
   .entry:hover{border-color:rgba(90,169,255,.4);transform:translateY(-2px)}
   .mark{width:44px;height:44px;border-radius:11px;background:rgba(90,169,255,.14);color:var(--accent);
     display:flex;align-items:center;justify-content:center;font-weight:700;font-size:15px;letter-spacing:.04em;margin-bottom:14px}
-  .entry h2{font-size:18px;margin:0 0 4px;font-weight:600}
+  .entry h3{font-size:18px;margin:0 0 4px;font-weight:600}
   .entry .desc{margin:0;color:var(--dim);font-size:13px}
   .go{margin-top:16px;font-size:12px;color:var(--accent);letter-spacing:.04em}
   footer{margin-top:34px;text-align:center;color:var(--faint);font-size:12px}
@@ -38,28 +42,37 @@
 <div class="wrap">
   <header>
     <h1>下载与在线使用</h1>
-    <p class="sub">选择要下载或打开的产品</p>
+    <p class="sub">装客户端，或直接在网页上用</p>
   </header>
 
-  <div class="grid">
-    <a class="entry" href="main/">
-      <div class="mark">CS</div>
-      <h2>云端存储器</h2>
-      <p class="desc">Windows 安装版与 Android 客户端</p>
-      <div class="go">进入下载 →</div>
-    </a>
-    <a class="entry" href="chat/">
-      <div class="mark">网</div>
-      <h2>网聊 Online Chatting</h2>
-      <p class="desc">Windows 安装版、Android 客户端</p>
-      <div class="go">进入下载 →</div>
-    </a>
-    <a class="entry" href="ai/">
-      <div class="mark">纪</div>
-      <h2>纪元 AI</h2>
-      <p class="desc">网页版对话：拆解问题、检索整理后交付</p>
-      <div class="go">打开对话 →</div>
-    </a>
+  <div class="block">
+    <h2 class="sec">客户端下载</h2>
+    <div class="grid">
+      <a class="entry" href="main/">
+        <div class="mark">CS</div>
+        <h3>云端存储器</h3>
+        <p class="desc">Windows 安装版与 Android 客户端</p>
+        <div class="go">进入下载 →</div>
+      </a>
+      <a class="entry" href="chat/">
+        <div class="mark">网</div>
+        <h3>网聊 Online Chatting</h3>
+        <p class="desc">Windows 安装版、Android 客户端</p>
+        <div class="go">进入下载 →</div>
+      </a>
+    </div>
+  </div>
+
+  <div class="block">
+    <h2 class="sec">网页直接运行</h2>
+    <div class="grid one">
+      <a class="entry" href="ai/">
+        <div class="mark">纪</div>
+        <h3>纪元 AI · 网页版</h3>
+        <p class="desc">浏览器里直接对话：拆解问题、检索资料、整理后交付，思考过程逐字显示</p>
+        <div class="go">打开对话 →</div>
+      </a>
+    </div>
   </div>
 
   <footer>fsc11662.github.io · 仅供学习与内部交流使用</footer>
